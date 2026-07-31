@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -euo pipefail
+
 if [[ -f ./util/zigbee.h && -f ./lib/libzgb.a ]]; then
     echo "Remote dependancies already installed"
 else
