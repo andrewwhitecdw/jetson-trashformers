@@ -21,6 +21,9 @@ else
         #remove the zip file
         rm ./zigbee_sdk_linux_v1_00.zip
 
+        # ensure target directories exist
+        mkdir -p ./util ./lib
+
         #copy the zigbee header file to ./util
         cp ./ZIGBEE_SDK_Linux_v1_00/include/zigbee.h ./util
 
