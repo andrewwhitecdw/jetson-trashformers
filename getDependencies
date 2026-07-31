@@ -9,8 +9,7 @@ else
     read -p "Would you like to download these dependancies? [Y/n]" -r
     echo 
 
-    #if [[ $REPLY =~ ^[Yy]|(\r\n|\r|\n)$ ]]; then
-    if [[ $REPLY =~ ^[Yy]$ ]] || [[ $REPLY =~ ^$ ]]; then
+    if [[ $REPLY =~ ^[Yy]?$ ]]; then
         echo "####### Downloading Zigbee Dependencies ########"
         #Download zigb files to a zip folder
         wget -N http://support.robotis.com/en/baggage_files/zigbee_sdk/zigbee_sdk_linux_v1_00.zip
